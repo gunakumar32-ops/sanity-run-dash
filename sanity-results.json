@@ -1,0 +1,90 @@
+[
+  {
+    "date": "2026-12-20",
+    "platform": "CC",
+    "homeRegion": "Sca",
+    "userType": "Adult",
+    "hostRegion": "Sca",
+    "type": "Phone",
+    "submitted": "Yes",
+    "created": "Yes",
+    "status": "Pass"
+  },
+  {
+    "date": "2026-12-20",
+    "platform": "CC",
+    "homeRegion": "NCA",
+    "userType": "Adult",
+    "hostRegion": "NCA",
+    "type": "Phone",
+    "submitted": "Yes",
+    "created": "No",
+    "status": "Fail"
+  },
+  {
+    "date": "2026-12-20",
+    "platform": "CC",
+    "homeRegion": "MDI",
+    "userType": "Adult",
+    "hostRegion": "MDI",
+    "type": "Phone",
+    "submitted": "Yes",
+    "created": "Yes",
+    "status": "Pass"
+  },
+  {
+    "date": "2026-12-20",
+    "platform": "CC",
+    "homeRegion": "WAS",
+    "userType": "Teen",
+    "hostRegion": "WAS",
+    "type": "Phone",
+    "submitted": "Yes",
+    "created": "Yes",
+    "status": "Pass"
+  },
+  {
+    "date": "2026-12-20",
+    "platform": "CC",
+    "homeRegion": "GGA",
+    "userType": "Adult",
+    "hostRegion": "GGA",
+    "type": "Phone",
+    "submitted": "Yes",
+    "created": "No",
+    "status": "Fail"
+  },
+  {
+    "date": "2026-12-20",
+    "platform": "CC",
+    "homeRegion": "KNW",
+    "userType": "Teen",
+    "hostRegion": "KNW",
+    "type": "Phone",
+    "submitted": "Yes",
+    "created": "Yes",
+    "status": "Pass"
+  },
+  {
+    "date": "2026-12-20",
+    "platform": "CC",
+    "homeRegion": "Nev",
+    "userType": "Adult",
+    "hostRegion": "Nev",
+    "type": "Phone",
+    "submitted": "Yes",
+    "created": "Yes",
+    "status": "Pass"
+  },
+  {
+    "date": "2026-12-20",
+    "platform": "CC",
+    "homeRegion": "Col",
+    "userType": "Adult",
+    "hostRegion": "Col",
+    "type": "Phone",
+    "submitted": "Yes",
+    "created": "Yes",
+    "status": "Pass"
+  }
+]

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f5ff">
+  <title>Sanity Run | Quality Assurance Studio</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <main class="app" id="dashboard">
+    <header class="header">
+      <div><p class="eyebrow">✦ QUALITY ASSURANCE STUDIO</p><h1>Sanity Run Dashboard</h1><p class="subtitle">Daily execution overview · Last 30 calendar days</p></div>
+      <div class="date-card"><label for="runDate">📅 Select run date</label><input type="date" id="runDate" aria-describedby="dateHelp"><small id="dateHelp">Choose today or a past date within 30 days</small></div>
+    </header>
+    <div id="alert" class="alert" role="alert" hidden></div>
+    <nav class="tabs" aria-label="Platform"><button class="tab active" type="button" data-platform="CC" aria-pressed="true">CC</button><button class="tab" type="button" data-platform="Web" aria-pressed="false">Web</button><button class="tab" type="button" data-platform="Mobile" aria-pressed="false">Mobile</button></nav>
+    <section id="content" aria-live="polite"><div class="loading">Loading sanity run results…</div></section>
+    <footer class="footer">Quality Assurance Studio · Data shown only for available run dates</footer>
+  </main>
+</body>
+</html>
